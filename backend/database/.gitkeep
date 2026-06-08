@@ -1,0 +1,2 @@
+# This file ensures the database/ directory is tracked by git.
+# The SQLite database file (database.db) is auto-generated at runtime.

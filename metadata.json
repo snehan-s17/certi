@@ -1,0 +1,6 @@
+{
+  "name": "CertiGuard AI",
+  "description": "AI-Powered Universal Certificate Forgery Detection platform using advanced OCR, Computer Vision, and Machine Learning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
