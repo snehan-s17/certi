@@ -18,6 +18,4 @@ reportlab
 pypdfium2
 pyzbar
 pdf2image
-sentence-transformers
-faiss-cpu
 gunicorn
